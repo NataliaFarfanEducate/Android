@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyTask</string>
+    <string name="etTask">Escriba la tarea</string>
+    <string name="btnAddTask">Agregar Tarea</string>
+    <string name="btnUpdateTask">Actualizar</string>
+    <string name="btnRemoveTask">Eliminar</string>
+</resources>

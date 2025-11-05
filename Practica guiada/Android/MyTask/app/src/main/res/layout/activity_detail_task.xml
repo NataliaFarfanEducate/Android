@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="10dp"
+    android:layout_marginTop="10dp"
+    android:orientation="vertical"
+    tools:context=".DetailTask">
+
+    <EditText
+        android:id="@+id/etDetailTask"
+        android:layout_width="match_parent"
+        android:minHeight="48dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/etTask"
+        android:layout_marginTop="100dp"/>
+    <Button
+        android:id="@+id/btnUpdateTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btnUpdateTask"
+        android:layout_marginTop="15dp"/>
+    <Button
+        android:id="@+id/btnRemoveTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btnRemoveTask"
+        android:layout_marginTop="3dp"/>
+
+</LinearLayout>
